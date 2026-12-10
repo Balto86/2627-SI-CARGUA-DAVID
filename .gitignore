@@ -1,0 +1,27 @@
+# --- Graphify: caché local y sidecars temporales ---
+graphify-out/cache/
+graphify-out/.graphify_*
+graphify-out/.needs_update
+
+# --- Archivos temporales de documentos y herramientas ---
+~$*
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# --- Archivos de sistema (Windows / macOS / Linux) ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+.DS_Store
+.AppleDouble
+.LSOverride
+*~
+
+# --- Python / Entornos locales ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
