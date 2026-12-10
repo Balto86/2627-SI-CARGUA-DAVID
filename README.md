@@ -10,16 +10,16 @@ Repositorio de trabajo para el desarrollo progresivo de la **Guía de Prácticas
 
 | Aspecto | Estado | Detalle |
 | :--- | :--- | :--- |
-| **Definición de la organización** | **Pendiente (Bloqueante)** | **Aún no se ha definido la empresa real o ficticia** con la que se va a trabajar. Todas las actividades técnicas (Fases 1 a 8) dependen de esta decisión inicial. |
-| **Modalidad de trabajo** | Por confirmar | Individual o grupal (máximo 3 integrantes, según la guía). |
+| **Definición de la organización** | **Completado** | **Centro Médico de Especialidades "San Antonio" S.A.** *(ficticia; sector salud privada: consulta externa, laboratorio clínico e imagenología; 45 colaboradores internos y ~1.500 pacientes activos mensuales; portal web de citas/resultados, base de datos clínica y red LAN/Wi-Fi)*. |
+| **Modalidad de trabajo** | **Completado** | Individual (**David Cargua**). |
 | **Archivo de guía** | Completado | Guardado en `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`. |
 | **Análisis de la guía y hoja de ruta** | Completado | Documentado en este `README.md`. |
 | **Estructura de entregas (`entregas/`)** | Completado | Creadas las 4 carpetas incrementales con `documento/`, `presentacion/`, `guion-video/`, `evidencias/` y su `README.md` por etapa (sin contenido técnico aún). |
-| **Ejecución de actividades (Fases 1–9)** | No iniciada | En espera de definir el entorno organizacional y confirmar inicio. |
+| **Ejecución de actividades (Fases 1–9)** | No iniciada | Escenario y modalidad definidos; listo para comenzar la ejecución técnica de la **Fase 1** cuando se indique. |
 
 ### Checklist de Progreso General
 
-- [ ] **Paso previo:** Definir la empresa/organización real o ficticia (actividad principal, usuarios aproximados, áreas y alcance).
+- [x] **Paso previo:** Definir la empresa/organización real o ficticia y modalidad — **Centro Médico de Especialidades "San Antonio" S.A.** (ficticia) · Modalidad individual (**David Cargua**).
 - [ ] **Fase 1:** Caracterización del entorno organizacional y activos de información.
 - [ ] **Fase 2:** Análisis de fundamentos, modelos y estándares de seguridad informática.
 - [ ] **Fase 3:** Gestión del riesgo, amenazas y vulnerabilidades.
@@ -110,7 +110,7 @@ El proyecto se ejecutará en **4 entregas parciales e incrementales** dentro de 
 
 ## Hoja de Ruta del Proyecto
 
-> **Prerrequisito inmediato (Paso 0):** Seleccionar y documentar el **entorno organizacional (real o ficticio)** antes de iniciar la Fase 1. Ejemplos sugeridos en la guía: institución educativa, empresa comercial, entidad pública, clínica, cooperativa, oficina administrativa, campus académico o pequeña empresa tecnológica.
+> **Escenario base definido (Paso 0 completado):** **Centro Médico de Especialidades "San Antonio" S.A.** (organización ficticia del sector salud privada: consulta externa, laboratorio clínico e imagenología; 45 colaboradores internos y ~1.500 pacientes activos mensuales; portal web de citas/resultados, base de datos clínica y red LAN/Wi-Fi). Modalidad: **Individual (David Cargua)**.
 
 ### Fase 1: Caracterización del Entorno Organizacional y Activos de Información
 - **1.1.** Seleccionar el entorno organizacional (ficticio o realista).
@@ -230,4 +230,4 @@ El proyecto se ejecutará en **4 entregas parciales e incrementales** dentro de 
 
 ## Próximo Paso
 
-Indicar la **empresa o institución (real o ficticia)** con la que se trabajará (y si será individual o en grupo de hasta 3 personas) para desbloquear la **Fase 1** y comenzar a construir el escenario, los inventarios y los diagramas.
+Iniciar la ejecución técnica de la **Fase 1** (caracterización detallada, inventario/clasificación CIA de activos y diagrama general del entorno tecnológico) para **Centro Médico de Especialidades "San Antonio" S.A.** dentro de `entregas/01-fundamentos-y-riesgos/`.

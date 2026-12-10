@@ -1,7 +1,17 @@
 # Entrega 01 — Fundamentos, Entorno Organizacional y Gestión de Riesgos
 
-> **Estado:** Pendiente (bloqueada hasta definir la empresa real o ficticia en el proyecto).  
+> **Estado:** Pendiente de ejecución técnica (escenario organizacional y modalidad definidos; listo para iniciar la Fase 1).  
 > **Guía base:** [Guia_Practicas_01_Seguridad_Informatica.pdf](../../guia/Guia_Practicas_01_Seguridad_Informatica.pdf)
+
+---
+
+## Escenario Organizacional y Modalidad Definidos
+
+- **Modalidad de trabajo:** Individual (**David Cargua**).
+- **Organización seleccionada (ficticia):** **Centro Médico de Especialidades "San Antonio" S.A.**
+- **Sector y servicios principales:** Salud privada — consulta externa, laboratorio clínico e imagenología.
+- **Población de usuarios:** 45 colaboradores internos y ~1.500 pacientes activos mensuales.
+- **Componentes tecnológicos clave:** Portal web de citas y resultados, base de datos clínica y red LAN/Wi-Fi.
 
 ---
 
