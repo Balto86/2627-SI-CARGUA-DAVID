@@ -1,15 +1,9 @@
 {
   "README.md": {
-    "mtime": 1796918317.0402496,
-    "seen": 1796919377.3187635,
-    "ast_hash": "ffde2a014ae9299bfae80466393476ba",
-    "semantic_hash": "ffde2a014ae9299bfae80466393476ba"
-  },
-  "entregas/01-fundamentos-y-riesgos/README.md": {
-    "mtime": 1796918301.7593365,
-    "seen": 1796919377.3187764,
-    "ast_hash": "92791d03267f5508f66de2ab59264c0f",
-    "semantic_hash": "92791d03267f5508f66de2ab59264c0f"
+    "mtime": 1797621541.5477772,
+    "seen": 1797621561.6636534,
+    "ast_hash": "4db5dc526644487d904d6d14d0cf05fc",
+    "semantic_hash": ""
   },
   "entregas/02-seguridad-web/README.md": {
     "mtime": 1796918301.779924,
@@ -34,5 +28,65 @@
     "seen": 1796919377.318794,
     "ast_hash": "081ae94609386aaec2832a2e6e002f77",
     "semantic_hash": "081ae94609386aaec2832a2e6e002f77"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
+    "mtime": 1797627967.2764034,
+    "seen": 1797628122.5790076,
+    "ast_hash": "3df35281bd9f2657649bdb2e19c52056",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_AVANCE_01.md": {
+    "mtime": 1797528740.335946,
+    "seen": 1797621204.8016672,
+    "ast_hash": "402322897ec8e7861137c556abe582b0",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/01_contexto_organizacional.md": {
+    "mtime": 1797525789.1416624,
+    "seen": 1797621204.8016737,
+    "ast_hash": "da627cc08271fefb34b563ebbae96113",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/02_inventario_y_clasificacion_activos_cid.md": {
+    "mtime": 1797525789.1996622,
+    "seen": 1797621204.8016803,
+    "ast_hash": "704f00bb8d5388e23fc2f7ff1c44b166",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md": {
+    "mtime": 1797526106.8936608,
+    "seen": 1797621204.8016868,
+    "ast_hash": "3d6dc3ba04974d9abc53473a7d7b9661",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/04_tablas_controles_y_matriz_riesgos.md": {
+    "mtime": 1797528367.4565027,
+    "seen": 1797621204.8016927,
+    "ast_hash": "cd192034ff2bb6d15c0bbec779d16e82",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/05_registro_procedencia_datos.md": {
+    "mtime": 1797528176.6990633,
+    "seen": 1797621204.8016994,
+    "ast_hash": "54d358914880ffe39adf7bff81f56373",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/guion-video/GUION_EXPOSICION_AVANCE_01.md": {
+    "mtime": 1797529704.500592,
+    "seen": 1797621204.8017051,
+    "ast_hash": "3d920e1b577ed63660951f58e620ab2c",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/presentacion/DIAPOSITIVAS_AVANCE_01.md": {
+    "mtime": 1797613174.1266212,
+    "seen": 1797621204.801711,
+    "ast_hash": "c20629ca1973d28eb411190b8e5f229d",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/documento/CPE SEGURIDAD INFORMATICA SEMANA 4.pdf": {
+    "mtime": 1797627798.0,
+    "seen": 1797628122.5790765,
+    "ast_hash": "d4db7d7b0a8e54a650f3d62d8fe3145e",
+    "semantic_hash": ""
   }
 }
