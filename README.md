@@ -101,7 +101,7 @@ El proyecto se ejecutará en **4 entregas parciales e incrementales** dentro de 
 
 | Entrega | Carpeta y guía de etapa | Secciones de la guía cubiertas | Estado |
 | :--- | :--- | :--- | :--- |
-| **Entrega 1** | [01-fundamentos-y-riesgos](entregas/01-fundamentos-y-riesgos/README.md) | **1.** Entorno organizacional y activos · **2.** Fundamentos, modelos y estándares · **3.** Gestión del riesgo, amenazas y vulnerabilidades | Pendiente |
+| **Entrega 1** | [entrega-01-fundamentos-y-riesgos](entregas/entrega-01-fundamentos-y-riesgos/README.md) | **1.** Entorno organizacional y activos · **2.** Fundamentos, modelos y estándares · **3.** Gestión del riesgo, amenazas y vulnerabilidades | Pendiente |
 | **Entrega 2** | [02-seguridad-web](entregas/02-seguridad-web/README.md) | **4.** Seguridad para sistemas web (arquitectura, superficie de ataque, OWASP, revisión controlada y desarrollo seguro) | Pendiente |
 | **Entrega 3** | [03-seguridad-bases-de-datos](entregas/03-seguridad-bases-de-datos/README.md) | **5.** Seguridad en bases de datos (activos/riesgos, mínimo privilegio, controles en SGBD, prevención SQLi y hardening) | Pendiente |
 | **Entrega 4** | [04-redes-y-propuesta-final](entregas/04-redes-y-propuesta-final/README.md) | **6.** Redes LAN/Wi-Fi · **7.** Análisis de tráfico y logs · **8.** Propuesta integral · **9.** Informe final UEA, video (10–15 min) y anexos | Pendiente |
@@ -197,7 +197,7 @@ El proyecto se ejecutará en **4 entregas parciales e incrementales** dentro de 
 ```text
 2627-SI-CARGUA-DAVID/
 ├── entregas/
-│   ├── 01-fundamentos-y-riesgos/
+│   ├── entrega-01-fundamentos-y-riesgos/
 │   │   ├── documento/
 │   │   ├── evidencias/
 │   │   ├── guion-video/
@@ -230,4 +230,4 @@ El proyecto se ejecutará en **4 entregas parciales e incrementales** dentro de 
 
 ## Próximo Paso
 
-Iniciar la ejecución técnica de la **Fase 1** (caracterización detallada, inventario/clasificación CIA de activos y diagrama general del entorno tecnológico) para **Centro Médico de Especialidades "San Antonio" S.A.** dentro de `entregas/01-fundamentos-y-riesgos/`.
+Iniciar la ejecución técnica de la **Fase 1** (caracterización detallada, inventario/clasificación CIA de activos y diagrama general del entorno tecnológico) para **Centro Médico de Especialidades "San Antonio" S.A.** dentro de `entregas/entrega-01-fundamentos-y-riesgos/`.

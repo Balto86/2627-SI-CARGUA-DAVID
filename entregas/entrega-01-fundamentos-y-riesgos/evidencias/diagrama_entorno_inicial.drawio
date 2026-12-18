@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="Antigravity-Drawio-Generator" version="24.7.0" type="device">
+  <diagram id="entorno-inicial-san-antonio" name="Entorno Tecnológico Inicial (Sec. 1.5)">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1120" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title_banner" value="Centro Médico de Especialidades &quot;San Antonio&quot; S.A. — Entorno Tecnológico Inicial (Sección 1.5)&#10;Modelo académico, no representa la red real · 45 colaboradores internos · ~1.500 pacientes activos mensuales" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#1a237e;strokeColor=#0d1440;fontColor=#ffffff;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1520" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="z_usuarios" value="Zona 1: Usuarios y Áreas (🟣 Generado — 45 colaboradores internos / ~1.500 pacientes mensuales)" style="swimlane;whiteSpace=wrap;html=0;startSize=28;fillColor=#e3f2fd;strokeColor=#1565c0;fontColor=#0d47a1;fontStyle=1;fontSize=12;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="95" width="1520" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="u_med" value="Dirección Médica (2) y&#10;Consulta Externa (14)&#10;Estaciones clínicas y tabletas&#10;(ACT-01, ACT-15)" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#1976d2;fontColor=#0d47a1;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="z_usuarios">
+          <mxGeometry x="20" y="42" width="280" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="u_lab" value="Laboratorio Clínico (7) e&#10;Imagenología (5)&#10;Estaciones análisis y equipos&#10;(ACT-03)" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#1976d2;fontColor=#0d47a1;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="z_usuarios">
+          <mxGeometry x="320" y="42" width="280" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="u_adm" value="Farmacia (4), Adm./Fact. (5)&#10;y Admisiones (6)&#10;Estaciones administrativas&#10;(ACT-02)" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#1976d2;fontColor=#0d47a1;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="z_usuarios">
+          <mxGeometry x="620" y="42" width="300" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="u_ti" value="Área de TI (2)&#10;1 Coordinador de TI&#10;1 Técnico de Soporte TI" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#1976d2;fontColor=#0d47a1;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="z_usuarios">
+          <mxGeometry x="940" y="42" width="250" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="u_ext" value="Pacientes Externos (~1.500/mes)&#10;y Visitantes BYOD&#10;Portal Web y Wi-Fi invitados&#10;(ACT-17)" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#fff8e1;strokeColor=#f57f17;fontColor=#e65100;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="z_usuarios">
+          <mxGeometry x="1210" y="42" width="290" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="z_red" value="Zona 2: Conectividad Interna — Red LAN Plana y Red Wi-Fi (🟣 Generado)" style="swimlane;whiteSpace=wrap;html=0;startSize=28;fillColor=#fff8e1;strokeColor=#ef6c00;fontColor=#e65100;fontStyle=1;fontSize=12;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="275" width="1520" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="lan_plana" value="Red LAN Cableada Plana — SIN VLANs (Switches y Cableado Estructurado)&#10;Todos los departamentos y servidores comparten dominio de red (ACT-13)" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#ef6c00;fontColor=#bf360c;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="z_red">
+          <mxGeometry x="30" y="42" width="560" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="wifi_corp" value="Red Wi-Fi Corporativa (PSK Compartida)&#10;Acceso interno para consultorios y tabletas (ACT-14, ACT-15)" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#ef6c00;fontColor=#bf360c;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="z_red">
+          <mxGeometry x="625" y="42" width="420" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="wifi_inv" value="Red Wi-Fi Invitados / Pacientes&#10;Sin aislamiento estricto frente a la LAN (ACT-14, ACT-17)" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffebee;strokeColor=#c62828;fontColor=#b71c1c;fontSize=11;align=center;verticalAlign=middle;dashed=1;" vertex="1" parent="z_red">
+          <mxGeometry x="1080" y="42" width="410" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="z_nucleo" value="Zona 3: Núcleo de Servidores, Bases de Datos, Autenticación y Aplicación Web (🟣 Generado)" style="swimlane;whiteSpace=wrap;html=0;startSize=28;fillColor=#f3e5f5;strokeColor=#6a1b9a;fontColor=#4a148c;fontStyle=1;fontSize=12;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="440" width="1030" height="295" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_dir" value="Sistema de Autenticación&#10;Directorio Local (Sin MFA)&#10;(ACT-10)" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#7b1fa2;fontColor=#4a148c;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="z_nucleo">
+          <mxGeometry x="25" y="45" width="225" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="srv_app" value="Servidor Aplicaciones Clínicas&#10;HCE, LIS y PACS local&#10;(ACT-04)" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#7b1fa2;fontColor=#4a148c;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="z_nucleo">
+          <mxGeometry x="275" y="45" width="240" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="srv_nas" value="Servidor / NAS Local&#10;Archivos y respaldos manuales&#10;(ACT-05)" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#7b1fa2;fontColor=#4a148c;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="z_nucleo">
+          <mxGeometry x="540" y="45" width="225" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="web_adm" value="Panel Administrativo Web&#10;Gestión interna (Sin MFA/WAF)&#10;(ACT-09)" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#7b1fa2;fontColor=#4a148c;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="z_nucleo">
+          <mxGeometry x="790" y="45" width="215" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="bd_cli" value="Base de Datos Clínica Central&#10;Historias, Lab y DICOM&#10;(ACT-06, ACT-11)" style="shape=cylinder3;whiteSpace=wrap;html=0;boundedLbl=1;backgroundOutline=1;size=12;fillColor=#ede7f6;strokeColor=#512da8;fontColor=#311b92;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="z_nucleo">
+          <mxGeometry x="140" y="175" width="270" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="bd_adm" value="BD Administrativa y Farmacia&#10;Facturación, nómina, inventario&#10;(ACT-07, ACT-12)" style="shape=cylinder3;whiteSpace=wrap;html=0;boundedLbl=1;backgroundOutline=1;size=12;fillColor=#ede7f6;strokeColor=#512da8;fontColor=#311b92;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="z_nucleo">
+          <mxGeometry x="440" y="175" width="260" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="web_pub" value="Portal Web Citas y Resultados&#10;Acceso a pacientes (~1.500/mes)&#10;(ACT-08)" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#7b1fa2;fontColor=#4a148c;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="z_nucleo">
+          <mxGeometry x="740" y="175" width="265" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="z_externa" value="Zona 4: Perímetro, Internet y Nube (🟣 Generado)" style="swimlane;whiteSpace=wrap;html=0;startSize=28;fillColor=#e0f2f1;strokeColor=#00695c;fontColor=#004d40;fontStyle=1;fontSize=12;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="440" width="460" height="295" as="geometry" />
+        </mxCell>
+        <mxCell id="rtr_isp" value="Router ISP / Firewall Perimetral Básico (ACT-14)&#10;Enlace único empresarial — Sin WAF ni IPS dedicado" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#00796b;fontColor=#004d40;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="z_externa">
+          <mxGeometry x="25" y="45" width="410" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="inet" value="Internet&#10;(Enlace Único)" style="ellipse;shape=cloud;whiteSpace=wrap;html=0;fillColor=#e1f5fe;strokeColor=#0277bd;fontColor=#01579b;fontStyle=1;fontSize=11;" vertex="1" parent="z_externa">
+          <mxGeometry x="110" y="138" width="240" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="cloud_saas" value="Servicios en la Nube (SaaS) — ACT-16&#10;Correo institucional y respaldo secundario externo" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#0277bd;fontColor=#01579b;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="z_externa">
+          <mxGeometry x="25" y="212" width="410" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="z_controles" value="Zona 5: Controles de Seguridad Existentes vs. Controles Ausentes (⚪ Juicio del Analista)" style="swimlane;whiteSpace=wrap;html=0;startSize=28;fillColor=#f5f5f5;strokeColor=#616161;fontColor=#212121;fontStyle=1;fontSize=12;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="765" width="1520" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl_ok" value="CONTROLES EXISTENTES (Estado Base)&#10;• Antivirus básico instalado en estaciones de trabajo&#10;• Firewall perimetral básico integrado en el router del ISP&#10;• Copias de respaldo manuales en unidad NAS local" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#e8f5e9;strokeColor=#2e7d32;strokeWidth=2;fontColor=#1b5e20;fontSize=11;align=left;verticalAlign=middle;spacingLeft=14;" vertex="1" parent="z_controles">
+          <mxGeometry x="25" y="42" width="715" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl_no" value="CONTROLES QUE NO EXISTEN ACTUALMENTE (Brechas Críticas)&#10;• Sin segmentación VLAN (LAN plana entre áreas, equipos médicos y servidores)&#10;• Sin MFA (autenticación de un solo factor en portal admin, correo y soporte)&#10;• Sin WAF ni IPS/IDS dedicado frente al Portal Web (ACT-08 / ACT-09)&#10;• Sin SIEM / monitoreo centralizado · Sin respaldo inmutable 3-2-1 fuera de sitio" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffebee;strokeColor=#c62828;strokeWidth=2;dashed=1;fontColor=#b71c1c;fontSize=11;align=left;verticalAlign=middle;spacingLeft=14;" vertex="1" parent="z_controles">
+          <mxGeometry x="765" y="42" width="730" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="footer_leyenda" value="Leyenda de Procedencia: 🟣 Generado (escenario ficticio, áreas, usuarios, activos ACT-01..ACT-17 y topología base)  |  ⚪ Juicio del analista (clasificación de controles existentes/ausentes y brechas)&#10;AVISO OBLIGATORIO: Modelo académico, no representa la red real · Sin direcciones IP reales, contraseñas ni datos personales reales." style="rounded=1;whiteSpace=wrap;html=0;fillColor=#eceff1;strokeColor=#607d8b;fontColor=#263238;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="980" width="1520" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#455a64;fontSize=11;" edge="1" parent="1" source="u_med" target="lan_plana">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#455a64;fontSize=11;" edge="1" parent="1" source="u_med" target="wifi_corp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#455a64;fontSize=11;" edge="1" parent="1" source="u_lab" target="lan_plana">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#455a64;fontSize=11;" edge="1" parent="1" source="u_adm" target="lan_plana">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#455a64;fontSize=11;" edge="1" parent="1" source="u_ti" target="lan_plana">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#455a64;fontSize=11;" edge="1" parent="1" source="u_ext" target="wifi_inv">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="Acceso externo HTTPS" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#455a64;fontSize=11;" edge="1" parent="1" source="u_ext" target="inet">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#455a64;fontSize=11;" edge="1" parent="1" source="wifi_corp" target="lan_plana">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="Sin aislamiento estricto" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=1.5;strokeColor=#c62828;dashed=1;fontColor=#b71c1c;fontSize=10;" edge="1" parent="1" source="wifi_inv" target="lan_plana">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#455a64;fontSize=11;" edge="1" parent="1" source="lan_plana" target="auth_dir">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#455a64;fontSize=11;" edge="1" parent="1" source="lan_plana" target="srv_app">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#455a64;fontSize=11;" edge="1" parent="1" source="lan_plana" target="srv_nas">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#455a64;fontSize=11;" edge="1" parent="1" source="lan_plana" target="web_adm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#455a64;fontSize=11;" edge="1" parent="1" source="lan_plana" target="rtr_isp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#455a64;fontSize=11;" edge="1" parent="1" source="auth_dir" target="srv_app">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#455a64;fontSize=11;" edge="1" parent="1" source="srv_app" target="bd_cli">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#455a64;fontSize=11;" edge="1" parent="1" source="srv_app" target="bd_adm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#455a64;fontSize=11;" edge="1" parent="1" source="srv_app" target="srv_nas">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#455a64;fontSize=11;" edge="1" parent="1" source="web_pub" target="bd_cli">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#455a64;fontSize=11;" edge="1" parent="1" source="web_adm" target="web_pub">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#455a64;fontSize=11;" edge="1" parent="1" source="rtr_isp" target="web_pub">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#455a64;fontSize=11;" edge="1" parent="1" source="rtr_isp" target="inet">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#455a64;fontSize=11;" edge="1" parent="1" source="inet" target="cloud_saas">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e24" value="Respaldo parcial" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=1.5;strokeColor=#0277bd;dashed=1;fontColor=#01579b;fontSize=10;" edge="1" parent="1" source="srv_nas" target="cloud_saas">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
