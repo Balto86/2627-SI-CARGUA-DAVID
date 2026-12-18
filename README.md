@@ -15,7 +15,7 @@ Repositorio de trabajo para el desarrollo progresivo de la **Guía de Prácticas
 | **Archivo de guía** | Completado | Guardado en `guia/Guia_Practicas_01_Seguridad_Informatica.pdf`. |
 | **Análisis de la guía y hoja de ruta** | Completado | Documentado en este `README.md`. |
 | **Estructura de entregas (`entregas/`)** | Completado | Creadas las 4 carpetas incrementales con `documento/`, `presentacion/`, `guion-video/`, `evidencias/` y su `README.md` por etapa (sin contenido técnico aún). |
-| **Ejecución de actividades (Fases 1–9)** | No iniciada | Escenario y modalidad definidos; listo para comenzar la ejecución técnica de la **Fase 1** cuando se indique. |
+| **Ejecución de actividades (Fases 1–9)** | En progreso (Entrega 01 completada) | Secciones 1, 2 y 3 ejecutadas y entregadas en `entregas/entrega-01-fundamentos-y-riesgos/`. |
 
 ### Checklist de Progreso General
 
@@ -101,7 +101,7 @@ El proyecto se ejecutará en **4 entregas parciales e incrementales** dentro de 
 
 | Entrega | Carpeta y guía de etapa | Secciones de la guía cubiertas | Estado |
 | :--- | :--- | :--- | :--- |
-| **Entrega 1** | [entrega-01-fundamentos-y-riesgos](entregas/entrega-01-fundamentos-y-riesgos/README.md) | **1.** Entorno organizacional y activos · **2.** Fundamentos, modelos y estándares · **3.** Gestión del riesgo, amenazas y vulnerabilidades | Pendiente |
+| **Entrega 1** | [entrega-01-fundamentos-y-riesgos](entregas/entrega-01-fundamentos-y-riesgos/README.md) | **1.** Entorno organizacional y activos · **2.** Fundamentos, modelos y estándares · **3.** Gestión del riesgo, amenazas y vulnerabilidades | Completado |
 | **Entrega 2** | [02-seguridad-web](entregas/02-seguridad-web/README.md) | **4.** Seguridad para sistemas web (arquitectura, superficie de ataque, OWASP, revisión controlada y desarrollo seguro) | Pendiente |
 | **Entrega 3** | [03-seguridad-bases-de-datos](entregas/03-seguridad-bases-de-datos/README.md) | **5.** Seguridad en bases de datos (activos/riesgos, mínimo privilegio, controles en SGBD, prevención SQLi y hardening) | Pendiente |
 | **Entrega 4** | [04-redes-y-propuesta-final](entregas/04-redes-y-propuesta-final/README.md) | **6.** Redes LAN/Wi-Fi · **7.** Análisis de tráfico y logs · **8.** Propuesta integral · **9.** Informe final UEA, video (10–15 min) y anexos | Pendiente |
