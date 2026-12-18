@@ -1,7 +1,7 @@
 # Entrega 01 - Fundamentos, Entorno Organizacional y Gestion de Riesgos
 
-- **Asignatura:** Seguridad Informatica (`UEA-L-UFPTI-015`) - Universidad Estatal Amazonica (UEA)
-- **Estudiante:** David Cargua (Modalidad individual)
+- **Asignatura:** Seguridad Informatica - Universidad Estatal Amazonica (UEA)
+- **Estudiante:** David Cargua (individual)
 - **Caso de estudio:** Centro Medico de Especialidades San Antonio S.A. *(Organizacion ficticia - Modelo academico)*
 - **Alcance:** Secciones 1, 2 y 3 de la Guia de Practica #01
 
@@ -9,7 +9,7 @@
 
 ## Video de Exposicion (5 a 7 minutos)
 
-- **Enlace al video:** https://google.com **Duracion:** ~05:45 min (10 diapositivas, caso organizacional, analisis profundo del riesgo prioritario `R-01` y plan de tratamiento).
+- **Enlace al video:** https://drive.google.com/file/d/1JaRZ7MZbG7Y86qsRz9vRLUZQRkDkKN22/view?usp=sharing **Duracion:** ~05:45 min (10 diapositivas, caso organizacional, analisis profundo del riesgo prioritario `R-01` y plan de tratamiento).
 
 ---
 
